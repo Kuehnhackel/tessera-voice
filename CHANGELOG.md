@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+- Hey Womo answers less to the radio: it must be surer (95 % instead of 85 %) and hear the phrase a little longer.
+  Say it clearly; if it now misses you too often, tell us.
+
 ## 0.2.0
 - A fifth wake phrase, Hey Womo: a model of its own, trained on German voices. Choose it under Wake phrase.
 - The build fetches the model from this plugin's GitHub repository, so it needs the internet once.

@@ -21,7 +21,7 @@ micro_wake_word:
       id: vp_alexa
     # A wake phrase of its own, trained with microWakeWord on German voices; the model and its manifest are in this
     # repository's models/ folder, taken from the release's tag (voice plus).
-    - model: github://Kuehnhackel/tessera-voice/models/hey_womo.json@v0.2.0
+    - model: github://Kuehnhackel/tessera-voice/models/hey_womo.json@v0.2.1
       id: vp_hey_womo
   vad:
   on_wake_word_detected:
