@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+- Wake phrase follows Home Assistant's own Wake word setting of the device: change it there, and the screen's setting and
+  the tile follow. The tile always says the phrase that really listens.
+- In the editor the tile's example says "Say your wake phrase" instead of Okay Nabu.
+
 ## 0.2.1
 - Hey Womo answers less to the radio: it must be surer (95 % instead of 85 %) and hear the phrase a little longer.
   Say it clearly; if it now misses you too often, tell us.

@@ -37,7 +37,8 @@ voice satellite in Home Assistant, in the area you give it.
 Hold the top bar, then **Settings**, **Plugins**, **Voice assistant plus**:
 
 - **Wake word**: whether the screen listens for its wake phrase. Off, a tap on the tile still asks.
-- **Wake phrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa or Hey Womo.
+- **Wake phrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa or Hey Womo. Home Assistant shows the device's own
+  **Wake word** setting too; when you change that one, Wake phrase follows it.
 - **Wake sound**: a short sound when the screen starts to listen, after the wake phrase or a tap.
 - **Thinking sound**: a soft sound, again and again, while Home Assistant works out the answer.
 - **Show popup**: a popup over the screen while it listens, thinks and answers (on unless you turn it off). See below.

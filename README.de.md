@@ -38,7 +38,8 @@ Sprach-Satellit im Bereich, den du ihm gibst.
 Obere Leiste gedrückt halten, dann **Einstellungen**, **Plugins**, **Sprachassistent plus**:
 
 - **Aktivierungswort**: ob der Bildschirm auf seine Aktivierungsphrase hört. Aus fragt ein Tipp auf die Kachel trotzdem.
-- **Aktivierungsphrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa oder Hey Womo.
+- **Aktivierungsphrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa oder Hey Womo. Home Assistant zeigt beim Gerät
+  auch sein eigenes **Aktivierungswort**; stellst du das um, folgt die Aktivierungsphrase von selbst.
 - **Ton beim Zuhören**: ein kurzer Ton, wenn der Bildschirm zuhört.
 - **Ton beim Nachdenken**: ein leiser Ton, immer wieder, während Home Assistant die Antwort sucht.
 - **Popup zeigen**: ein Popup über dem Bildschirm mit dem Gehörten und der Antwort.

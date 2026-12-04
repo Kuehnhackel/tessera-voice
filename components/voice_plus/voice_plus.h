@@ -96,6 +96,8 @@ class VoiceAssist : public Component, public tessera::Plugin {
   // Music played on the screen's media player when a question began: it plays on once the answer was spoken.
   bool resume_music_{false};
   void play_on_();
+  uint32_t synced_at_{0};
+  void follow_listening_phrase_();
   tessera::Sound wake_sound_, thinking_sound_;
   tessera::SoundPlayer sounds_;
 

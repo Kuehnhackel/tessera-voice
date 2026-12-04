@@ -186,6 +186,12 @@ void VoiceAssist::loop() {
   if (resume_music_ && !busy() && phase_ != Phase::LISTENING && phase_ != Phase::THINKING &&
       phase_ != Phase::ANSWERING)
     play_on_();
+  // Home Assistant's own Wake word (the Assist satellite's setting) switches the models too: once a second, when just
+  // one of them listens and Wake phrase names another, Wake phrase follows it, so the tile says what really listens.
+  if (now - synced_at_ >= 1000) {
+    synced_at_ = now;
+    follow_listening_phrase_();
+  }
   if (popup_ != nullptr && !busy() && phase_ != Phase::LISTENING && !close_at_)
     close_at_ = now + (answer_.empty() && phase_ != Phase::FAILED ? POPUP_EMPTY_MS : POPUP_AFTER_MS);
   if (popup_ != nullptr && close_at_ && (int32_t) (now - close_at_) >= 0) {
@@ -382,6 +388,20 @@ void VoiceAssist::session(bool on) {
   // The microphone stays the wake word's (its own answers back) while it should listen; otherwise it goes.
   if (wake_wanted_) claim_wake_word_();
   else tessera::audio::release(Side::IN, Role::VOICE, 0);
+}
+
+void VoiceAssist::follow_listening_phrase_() {
+  if (wake_phrase_ == nullptr) return;
+  int listening = -1;
+  for (size_t i = 0; i < phrases_.size(); ++i) {
+    if (!phrases_[i]->is_enabled()) continue;
+    if (listening >= 0) return;  // two at once (Home Assistant's second wake word): Wake phrase names one of them
+    listening = (int) i;
+  }
+  if (listening < 0 || (size_t) listening >= wake_phrase_->size()) return;
+  auto index = wake_phrase_->active_index();
+  if (index.has_value() && *index == (size_t) listening) return;
+  wake_phrase_->make_call().set_index((size_t) listening).perform();
 }
 
 void VoiceAssist::play_on_() {
