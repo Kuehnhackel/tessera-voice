@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "name": "Sprachassistent",
+    "listening": "Ich höre zu…",
+    "thinking": "Moment…",
+    "answering": "Antwortet",
+    "failed": "Das hat nicht geklappt",
+    "away": "Home Assistant ist nicht erreichbar",
+    "say_phrase": "Sag „{phrase}“",
+    "tap_to_ask": "Zum Fragen antippen",
+    "wake_word": "Aktivierungswort",
+    "wake_phrase": "Aktivierungsphrase",
+    "ask": "Jetzt fragen",
+    "wake_sound": "Ton beim Zuhören",
+    "thinking_sound": "Ton beim Nachdenken",
+    "show_popup": "Popup zeigen",
+    "resume_music": "Musik fortsetzen"
+  },
+  "app": {
+    "name": "Sprachassistent plus",
+    "summary": "Assist vom Bildschirm mit vier Aktivierungswörtern, auch Alexa, und Musik, die nach der Antwort weiterspielt.",
+    "tile_name": "Assistent",
+    "tile_example": "Sag „Okay Nabu“",
+    "bar_busy": "Assistent",
+    "bar_example": "Ich höre zu…",
+    "setting_wake_word": "Aktivierungswort",
+    "setting_wake_word_hint": "Ob der Bildschirm auf seine Aktivierungsphrase hört. Aus fragt ein Tipp auf die Kachel des Assistenten trotzdem.",
+    "setting_wake_phrase": "Aktivierungsphrase",
+    "setting_wake_phrase_hint": "Was du sagst, um eine Frage zu beginnen: Okay Nabu, Hey Jarvis, Hey Mycroft oder Alexa. Der Bildschirm erkennt es selbst, bis dahin verlässt nichts das Gerät.",
+    "setting_wake_sound": "Ton beim Zuhören",
+    "setting_wake_sound_hint": "Ein kurzer Ton, wenn der Bildschirm zuhört, nach der Aktivierungsphrase oder einem Tipp.",
+    "setting_thinking_sound": "Ton beim Nachdenken",
+    "setting_thinking_sound_hint": "Ein leiser Ton, immer wieder, während Home Assistant die Antwort sucht.",
+    "setting_show_popup": "Popup zeigen",
+    "setting_show_popup_hint": "Ein Popup über dem Bildschirm, während er zuhört, nachdenkt und antwortet, mit dem Gehörten und der Antwort, während sie gesprochen wird.",
+    "setting_resume_music": "Musik fortsetzen",
+    "setting_resume_music_hint": "Musik oder Radio, die eine Frage pausiert hat, spielen weiter, sobald die Antwort gesprochen ist."
+  }
+}
