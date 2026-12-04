@@ -23,7 +23,7 @@
     "name": "Spraakassistent plus",
     "summary": "Assist vanaf het scherm met vijf wekwoorden, waaronder Alexa en Hey Womo, en muziek die na het antwoord verder speelt.",
     "tile_name": "Assistent",
-    "tile_example": "Zeg “Okay Nabu”",
+    "tile_example": "Zeg je wekwoord",
     "bar_busy": "Assistent",
     "bar_example": "Luistert…",
     "setting_wake_word": "Wekwoord",

@@ -23,7 +23,7 @@
     "name": "Sprachassistent plus",
     "summary": "Assist vom Bildschirm mit fünf Aktivierungswörtern, auch Alexa und Hey Womo, und Musik, die nach der Antwort weiterspielt.",
     "tile_name": "Assistent",
-    "tile_example": "Sag „Okay Nabu“",
+    "tile_example": "Sag dein Aktivierungswort",
     "bar_busy": "Assistent",
     "bar_example": "Ich höre zu…",
     "setting_wake_word": "Aktivierungswort",

@@ -23,7 +23,7 @@
     "name": "Voice assistant plus",
     "summary": "Assist from the screen with five wake phrases, Alexa and Hey Womo among them, and music that plays on after the answer.",
     "tile_name": "Assistant",
-    "tile_example": "Say “Okay Nabu”",
+    "tile_example": "Say your wake phrase",
     "bar_busy": "Assistant",
     "bar_example": "Listening…",
     "setting_wake_word": "Wake word",

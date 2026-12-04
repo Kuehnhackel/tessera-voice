@@ -1,4 +1,4 @@
-# Voice assistant plus: Tessera's Voice assistant (MaxGramser, MIT) with a fourth wake phrase (Alexa), German texts and
+# Voice assistant plus: Tessera's Voice assistant (MaxGramser, MIT) with two more wake phrases (Alexa, Hey Womo), German texts and
 # music that plays on after the answer. Home Assistant's own Assist on the screen. The screen listens for a wake word on its own (ESPHome's
 # micro_wake_word), then hands what it hears to Home Assistant's Assist pipeline (ESPHome's voice_assistant) and plays
 # the answer on its media player. Speech to text, the conversation agent and text to speech are whatever Home
