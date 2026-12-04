@@ -3,7 +3,8 @@
 Tessera's own [Voice assistant](https://github.com/MaxGramser/tessera-plugins/tree/main/plugins/voice_assist) by
 MaxGramser, with three things added:
 
-- a fourth wake phrase, **Alexa**, beside Okay Nabu, Hey Jarvis and Hey Mycroft;
+- two more wake phrases, **Alexa** and **Hey Womo** (a German one of its own, "Womo" for camper), beside Okay Nabu,
+  Hey Jarvis and Hey Mycroft;
 - **German** words on the screen and in the app;
 - **Resume music**: the radio or music that a question paused plays on once the answer was spoken.
 
@@ -36,7 +37,7 @@ voice satellite in Home Assistant, in the area you give it.
 Hold the top bar, then **Settings**, **Plugins**, **Voice assistant plus**:
 
 - **Wake word**: whether the screen listens for its wake phrase. Off, a tap on the tile still asks.
-- **Wake phrase**: Okay Nabu, Hey Jarvis, Hey Mycroft or Alexa.
+- **Wake phrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa or Hey Womo.
 - **Wake sound**: a short sound when the screen starts to listen, after the wake phrase or a tap.
 - **Thinking sound**: a soft sound, again and again, while Home Assistant works out the answer.
 - **Show popup**: a popup over the screen while it listens, thinks and answers (on unless you turn it off). See below.
@@ -75,6 +76,8 @@ uses.
 ## Good to know
 
 - Made for the CrowPanel Advanced 10.1 ESP32-P4, where the original runs with its microphone and speaker.
+- Hey Womo is a model of its own, trained with [microWakeWord](https://github.com/OHF-Voice/micro-wake-word) on
+  German voices made by Piper; it may answer less surely than ESPHome's own models. Its files are in `models/`.
 - A real Amazon Echo in the same room also answers to Alexa: choose another wake phrase there.
 - With Home Assistant's Speech-to-Phrase, Assist understands fixed sentences (switch a light, set the heating, the
   time); with Whisper or Home Assistant Cloud, free sentences too.

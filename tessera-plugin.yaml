@@ -6,7 +6,7 @@
 # sound while Assist thinks (components/voice_plus/sounds). It needs a microphone, a speaker and a media player, which
 # a board brings (features/audio.yaml) or a plugin.
 id: voice_plus
-version: 0.1.0
+version: 0.2.0
 api: "0.19"
 icon: robot
 maintainer: Kuehnhackel
@@ -18,7 +18,7 @@ requires:
   psram: true
   features: [microphone, speaker, media_player]
 boards: any
-flash_kb: 420
+flash_kb: 485
 
 tiles:
   - id: assist

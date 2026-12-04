@@ -21,7 +21,7 @@
   },
   "app": {
     "name": "Sprachassistent plus",
-    "summary": "Assist vom Bildschirm mit vier Aktivierungswörtern, auch Alexa, und Musik, die nach der Antwort weiterspielt.",
+    "summary": "Assist vom Bildschirm mit fünf Aktivierungswörtern, auch Alexa und Hey Womo, und Musik, die nach der Antwort weiterspielt.",
     "tile_name": "Assistent",
     "tile_example": "Sag „Okay Nabu“",
     "bar_busy": "Assistent",
@@ -29,7 +29,7 @@
     "setting_wake_word": "Aktivierungswort",
     "setting_wake_word_hint": "Ob der Bildschirm auf seine Aktivierungsphrase hört. Aus fragt ein Tipp auf die Kachel des Assistenten trotzdem.",
     "setting_wake_phrase": "Aktivierungsphrase",
-    "setting_wake_phrase_hint": "Was du sagst, um eine Frage zu beginnen: Okay Nabu, Hey Jarvis, Hey Mycroft oder Alexa. Der Bildschirm erkennt es selbst, bis dahin verlässt nichts das Gerät.",
+    "setting_wake_phrase_hint": "Was du sagst, um eine Frage zu beginnen: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa oder Hey Womo. Der Bildschirm erkennt es selbst, bis dahin verlässt nichts das Gerät.",
     "setting_wake_sound": "Ton beim Zuhören",
     "setting_wake_sound_hint": "Ein kurzer Ton, wenn der Bildschirm zuhört, nach der Aktivierungsphrase oder einem Tipp.",
     "setting_thinking_sound": "Ton beim Nachdenken",

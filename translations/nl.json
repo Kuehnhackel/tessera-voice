@@ -21,7 +21,7 @@
   },
   "app": {
     "name": "Spraakassistent plus",
-    "summary": "Assist vanaf het scherm met vier wekwoorden, waaronder Alexa, en muziek die na het antwoord verder speelt.",
+    "summary": "Assist vanaf het scherm met vijf wekwoorden, waaronder Alexa en Hey Womo, en muziek die na het antwoord verder speelt.",
     "tile_name": "Assistent",
     "tile_example": "Zeg “Okay Nabu”",
     "bar_busy": "Assistent",

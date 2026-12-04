@@ -73,7 +73,7 @@ def main():
     large = page((2560, 1600), LIGHT, [
         ((0, 0, 0.5, 1), lambda d, b: assist(d, b, LIGHT, 'Listening…', 'Play NDR 2', MIC, 'accent', 2.6)),
         ((0.5, 0, 1, 0.5), lambda d, b: radio(d, b, LIGHT, 2.6)),
-        ((0.5, 0.5, 1, 1), lambda d, b: assist(d, b, LIGHT, 'Say “Alexa”', '', ROBOT, 'muted', 1.8)),
+        ((0.5, 0.5, 1, 1), lambda d, b: assist(d, b, LIGHT, 'Say “Hey Womo”', '', ROBOT, 'muted', 1.8)),
     ])
     small = page((960, 960), DARK, [
         ((0, 0, 1, 1), lambda d, b: assist(d, b, DARK, 'Say “Hey Jarvis”', 'Music plays on after the answer', ROBOT,

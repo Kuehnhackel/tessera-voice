@@ -21,7 +21,7 @@
   },
   "app": {
     "name": "Voice assistant plus",
-    "summary": "Assist from the screen with four wake phrases, Alexa among them, and music that plays on after the answer.",
+    "summary": "Assist from the screen with five wake phrases, Alexa and Hey Womo among them, and music that plays on after the answer.",
     "tile_name": "Assistant",
     "tile_example": "Say “Okay Nabu”",
     "bar_busy": "Assistant",

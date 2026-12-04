@@ -2,7 +2,7 @@
 # pipeline for everything after it, and two settings. The microphone and the media player are the screen's
 # (ts_microphone, ts_media_player: the features this plugin needs), so nothing here owns a bus or a pin.
 
-# The wake words, all three on the screen; Wake phrase chooses the one that listens.
+# The wake words, all five on the screen; Wake phrase chooses the one that listens.
 micro_wake_word:
   id: vp_wake
   microphone:
@@ -19,6 +19,10 @@ micro_wake_word:
     # One more of ESPHome's own models (voice plus).
     - model: alexa
       id: vp_alexa
+    # A wake phrase of its own, trained with microWakeWord on German voices; the model and its manifest are in this
+    # repository's models/ folder, taken from the release's tag (voice plus).
+    - model: github://Kuehnhackel/tessera-voice/models/hey_womo.json@v0.2.0
+      id: vp_hey_womo
   vad:
   on_wake_word_detected:
     - voice_assistant.start:
@@ -125,7 +129,7 @@ select:
     icon: mdi:chat-processing
     optimistic: true
     restore_value: true
-    options: ["Okay Nabu", "Hey Jarvis", "Hey Mycroft", "Alexa"]
+    options: ["Okay Nabu", "Hey Jarvis", "Hey Mycroft", "Alexa", "Hey Womo"]
     initial_option: "Okay Nabu"
     entity_category: config
     on_value:
@@ -137,7 +141,7 @@ voice_plus:
   wake_word: vp_wake
   wake_word_on: vp_wake_word
   wake_phrase: vp_wake_phrase
-  phrases: [vp_okay_nabu, vp_hey_jarvis, vp_hey_mycroft, vp_alexa]
+  phrases: [vp_okay_nabu, vp_hey_jarvis, vp_hey_mycroft, vp_alexa, vp_hey_womo]
   speaker: ts_speaker
   media_player: ts_media_player
   wake_sound_on: vp_wake_sound

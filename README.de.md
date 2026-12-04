@@ -3,7 +3,8 @@
 Tesseras eigener [Sprachassistent](https://github.com/MaxGramser/tessera-plugins/tree/main/plugins/voice_assist)
 (Voice assistant) von MaxGramser, mit drei Ergänzungen:
 
-- ein viertes Aktivierungswort, **Alexa**, neben Okay Nabu, Hey Jarvis und Hey Mycroft;
+- zwei weitere Aktivierungswörter, **Alexa** und **Hey Womo** (ein eigenes, deutsches), neben Okay Nabu, Hey Jarvis
+  und Hey Mycroft;
 - **deutsche** Texte auf dem Bildschirm und in der App;
 - **Musik fortsetzen**: Radio oder Musik, die eine Frage pausiert hat, spielen weiter, sobald die Antwort gesprochen ist.
 
@@ -37,7 +38,7 @@ Sprach-Satellit im Bereich, den du ihm gibst.
 Obere Leiste gedrückt halten, dann **Einstellungen**, **Plugins**, **Sprachassistent plus**:
 
 - **Aktivierungswort**: ob der Bildschirm auf seine Aktivierungsphrase hört. Aus fragt ein Tipp auf die Kachel trotzdem.
-- **Aktivierungsphrase**: Okay Nabu, Hey Jarvis, Hey Mycroft oder Alexa.
+- **Aktivierungsphrase**: Okay Nabu, Hey Jarvis, Hey Mycroft, Alexa oder Hey Womo.
 - **Ton beim Zuhören**: ein kurzer Ton, wenn der Bildschirm zuhört.
 - **Ton beim Nachdenken**: ein leiser Ton, immer wieder, während Home Assistant die Antwort sucht.
 - **Popup zeigen**: ein Popup über dem Bildschirm mit dem Gehörten und der Antwort.
@@ -50,6 +51,9 @@ Die Einstellungen sind auch Entitäten des Bildschirms in Home Assistant ("Wake 
 ## Gut zu wissen
 
 - Gemacht für das CrowPanel Advanced 10.1 ESP32-P4, auf dem das Original mit Mikrofon und Lautsprecher läuft.
+- Hey Womo ist ein eigenes Modell, trainiert mit [microWakeWord](https://github.com/OHF-Voice/micro-wake-word) auf
+  deutschen Piper-Stimmen; es erkennt eventuell etwas weniger sicher als die Modelle von ESPHome. Die Dateien liegen
+  in `models/`.
 - Ein echter Amazon Echo im selben Raum reagiert auch auf Alexa: Wähle dann eine andere Aktivierungsphrase.
 - Mit Speech-to-Phrase versteht Assist feste Sätze (Licht schalten, Heizung stellen, die Uhrzeit), mit Whisper oder
   Home Assistant Cloud auch freie Sätze.
