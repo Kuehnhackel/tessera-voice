@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- Hey Womo is stricter: it must be 97 % sure over a slightly longer stretch of sound, so "Hallo hallo" should no longer
+  wakes it. Say "Hey Womo" clearly; if it now misses you too often, tell us.
+
 ## 0.3.0
 - Hey Womo is trained anew, now also with German speech it must not answer to: everyday sentences, radio talk and
   words that sound alike (Hallo, Womo alone, Hey Momo). It reacts far less to the radio and to talk in the room.
