@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+- Hey Womo is trained anew, now also with German speech it must not answer to: everyday sentences, radio talk and
+  words that sound alike (Hallo, Womo alone, Hey Momo). It reacts far less to the radio and to talk in the room.
+
 ## 0.2.2
 - Wake phrase follows Home Assistant's own Wake word setting of the device: change it there, and the screen's setting and
   the tile follow. The tile always says the phrase that really listens.
